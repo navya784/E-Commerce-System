@@ -1,0 +1,242 @@
+{
+  "categories": [
+    {
+      "id": "cat-electronics",
+      "name": "Electronics",
+      "description": "Displays, mobile devices, and connected hardware."
+    },
+    {
+      "id": "cat-accessories",
+      "name": "Accessories",
+      "description": "Everyday carry and productivity accessories."
+    },
+    {
+      "id": "cat-furniture",
+      "name": "Furniture",
+      "description": "Office furniture and ergonomic equipment."
+    },
+    {
+      "id": "cat-books",
+      "name": "Books",
+      "description": "Technical books and reference material."
+    }
+  ],
+  "products": [
+    {
+      "id": "000001",
+      "name": "4K Ultra HD Monitor",
+      "category": "Electronics",
+      "description": "27-inch 4K IPS display with 144Hz refresh rate, HDR support, and USB-C docking.",
+      "price": 379.99,
+      "stock": 49,
+      "status": "IN STOCK"
+    },
+    {
+      "id": "000002",
+      "name": "Blue Light Blocking Glasses",
+      "category": "Accessories",
+      "description": "Anti-fatigue glasses for screen use, UV400 protection, lightweight frame.",
+      "price": 24.99,
+      "stock": 82,
+      "status": "IN STOCK"
+    },
+    {
+      "id": "000003",
+      "name": "Ergonomic Office Chair",
+      "category": "Furniture",
+      "description": "Lumbar support office chair with adjustable armrests and breathable mesh.",
+      "price": 329.99,
+      "stock": 12,
+      "status": "IN STOCK"
+    },
+    {
+      "id": "000004",
+      "name": "Laptop Backpack Pro",
+      "category": "Accessories",
+      "description": "Water-resistant 30L backpack with dedicated 17-inch laptop compartment.",
+      "price": 79.99,
+      "stock": 55,
+      "status": "IN STOCK"
+    },
+    {
+      "id": "000005",
+      "name": "Mechanical Keyboard",
+      "category": "Electronics",
+      "description": "Hot-swappable keyboard with tactile switches, RGB lighting, and compact layout.",
+      "price": 119.99,
+      "stock": 38,
+      "status": "IN STOCK"
+    },
+    {
+      "id": "000006",
+      "name": "Wireless Precision Mouse",
+      "category": "Electronics",
+      "description": "Silent click wireless mouse with adjustable DPI and fast charging.",
+      "price": 49.98,
+      "stock": 64,
+      "status": "IN STOCK"
+    },
+    {
+      "id": "000007",
+      "name": "Node.js Systems Handbook",
+      "category": "Books",
+      "description": "Practical backend architecture guide for Express, APIs, and database workflows.",
+      "price": 39.99,
+      "stock": 27,
+      "status": "IN STOCK"
+    },
+    {
+      "id": "000014",
+      "name": "IPHONE 15 PRO",
+      "category": "Electronics",
+      "description": "Flagship mobile device asset configured for rapid checkout demonstrations.",
+      "price": 250,
+      "stock": 18,
+      "status": "IN STOCK"
+    }
+  ],
+  "customers": [
+    {
+      "id": "E-00001",
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "phone": "555-0101",
+      "address": "123 Maple St, Springfield",
+      "status": "VIP"
+    },
+    {
+      "id": "E-00002",
+      "name": "Bob Martinez",
+      "email": "bob@example.com",
+      "phone": "555-0102",
+      "address": "456 Oak Ave, Shelbyville",
+      "status": "VIP"
+    },
+    {
+      "id": "E-00003",
+      "name": "Carol Williams",
+      "email": "carol@example.com",
+      "phone": "555-0103",
+      "address": "789 Pine Rd, Capital City",
+      "status": "VIP"
+    },
+    {
+      "id": "E-00004",
+      "name": "David Chen",
+      "email": "david@example.com",
+      "phone": "555-0104",
+      "address": "321 Elm Blvd, Ogdenville",
+      "status": "STANDARD"
+    },
+    {
+      "id": "E-00005",
+      "name": "Eva Rodriguez",
+      "email": "eva@example.com",
+      "phone": "555-0105",
+      "address": "654 Birch Lane, North Haverbrook",
+      "status": "STANDARD"
+    },
+    {
+      "id": "E-00006",
+      "name": "Vismitha R",
+      "email": "vismithar246@gmail.com",
+      "phone": "9538754120",
+      "address": "W/O RAJESHA #25, PRASHANTH LAYOUT",
+      "status": "VIP"
+    },
+    {
+      "id": "E-00013",
+      "name": "manya",
+      "email": "343@gmail.com",
+      "phone": "953875576",
+      "address": "mysore",
+      "status": "STANDARD"
+    },
+    {
+      "id": "E-00007",
+      "name": "nes",
+      "email": "123@bmsit.com",
+      "phone": "953875444",
+      "address": "yelahanka",
+      "status": "VIP"
+    }
+  ],
+  "orders": [
+    {
+      "id": "000010",
+      "customerId": "E-00001",
+      "customerName": "Alice Johnson",
+      "customerEmail": "alice@example.com",
+      "phone": "555-0101",
+      "address": "123 Maple St, Springfield",
+      "status": "PENDING",
+      "createdAt": "2026-05-06T17:23:00.000Z",
+      "items": [
+        {
+          "productId": "000006",
+          "name": "Wireless Precision Mouse",
+          "quantity": 1,
+          "price": 49.98
+        }
+      ],
+      "total": 49.98
+    },
+    {
+      "id": "000011",
+      "customerId": "E-00001",
+      "customerName": "Alice Johnson",
+      "customerEmail": "alice@example.com",
+      "phone": "555-0101",
+      "address": "123 Maple St, Springfield",
+      "status": "PENDING",
+      "createdAt": "2026-05-06T17:24:00.000Z",
+      "items": [
+        {
+          "productId": "000002",
+          "name": "Blue Light Blocking Glasses",
+          "quantity": 1,
+          "price": 24.99
+        }
+      ],
+      "total": 24.99
+    },
+    {
+      "id": "000012",
+      "customerId": "E-00007",
+      "customerName": "nes",
+      "customerEmail": "123@bmsit.com",
+      "phone": "953875444",
+      "address": "yelahanka",
+      "status": "PENDING",
+      "createdAt": "2026-05-07T05:00:00.000Z",
+      "items": [
+        {
+          "productId": "000001",
+          "name": "4K Ultra HD Monitor",
+          "quantity": 1,
+          "price": 379.99
+        }
+      ],
+      "total": 379.99
+    },
+    {
+      "id": "000013",
+      "customerId": "E-00013",
+      "customerName": "manya",
+      "customerEmail": "343@gmail.com",
+      "phone": "953875576",
+      "address": "mysore",
+      "status": "PENDING",
+      "createdAt": "2026-05-07T17:46:00.000Z",
+      "items": [
+        {
+          "productId": "000007",
+          "name": "Node.js Systems Handbook",
+          "quantity": 1,
+          "price": 39.99
+        }
+      ],
+      "total": 39.99
+    }
+  ]
+}

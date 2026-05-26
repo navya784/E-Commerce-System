@@ -1,0 +1,20 @@
+{
+  "name": "nexus-ecommerce-system",
+  "version": "1.0.0",
+  "description": "Dark themed e-commerce inventory and sales system with storefront, cart, checkout, orders, and admin workflow.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "check": "node --check server/index.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "inventory",
+    "orders",
+    "dbms",
+    "node"
+  ],
+  "license": "MIT"
+}

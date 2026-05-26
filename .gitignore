@@ -1,0 +1,7 @@
+node_modules/
+server/db.json
+server/*.log
+pdf_images/
+.env
+.DS_Store
+Thumbs.db
